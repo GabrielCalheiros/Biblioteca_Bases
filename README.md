@@ -1,46 +1,47 @@
 # Biblioteca Bases
 
-![image](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
-![image](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![image](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 
+Repositório pessoal para armazenar cadernos, listas de leitura, catálogos temáticos e referências provenientes de diversas fontes, publicado via GitHub Pages.
 
-An repo to save all my reading lists and more. 
+- **Site:** https://gabrielcalheiros.github.io/Biblioteca_Bases/
+- **Repositório:** https://github.com/gabrielcalheiros/Biblioteca_Bases
 
-Acess the repo: [https://github.com/gabrielcalheiros/Biblioteca_Bases](https://github.com/gabrielcalheiros/Biblioteca_Bases)
-# Useful links:
+---
+
+## Estrutura do Projeto
+
+```text
+Biblioteca_Bases/
+├── index.html              # Página inicial
+├── reading_lists.html      # Listas de leitura organizadas
+├── style.css               # Folha de estilos principal
+├── Catalog.xlsx            # Planilha base de catálogo
+├── jewish_studies.pdf      # Documento de referência
+├── Catalog/                # Páginas HTML por tema (Architecture, Math, Religion)
+├── infoGraphics/           # Acervo de infográficos e imagens de referência
+└── Resources/              # Recursos adicionais e assets
+```
+
+## Visualização Local
+
+Por ser um site estático, basta abrir `index.html` no navegador ou servir localmente:
+
+```bash
+python3 -m http.server 8000
+```
+
+## Estado Atual e Próximos Passos
+
+- `Catalog.xlsx` possui alterações locais pendentes de commit.
+- Manter os caminhos na raiz (`index.html`, `reading_lists.html`, `style.css`) para preservar os links do GitHub Pages.
+- Continuar adicionando novas listas de leitura e referências conforme demanda pessoal.
+
+---
+
+## Links Úteis (Preservados)
 
 - [Acervo de imagens da biblioteca pública de NY](https://digitalcollections.nypl.org/)
-- [Acervo de imagens da Galeria Naconal de artes](https://www.nga.gov/collection-search-result.html?sortOrder=DEFAULT&artobj_downloadable=Image_download_available&pageNumber=1&lastFacet=artobj_downloadable)
-
-
-TO add:
-
-Every European National Epic — 1:06
-Hagakure — 02:31
-The Book of Five Rings — 03:29
-Watership Down — 04:18
-The Godfather — 04:59
-The Daodejing — 06:01
-Carlyle: On Heroes — 07:02
-Robert E. Howard: Various Works — 08:12
-Havamal — 09:23
-Confucius: Analects — 10:26
-Genghis Khan Bio — 11:37
-Sophocles: Ajax — 12:36
-Plutarch: Parallel Lives — 13:42
-Nietzsche: Thus Spoke Zarathustra — 14:34
-The Joy of Cooking — 15:42
-Machiavelli: The Prince — 16:24
-Blood Meridian — 17:28
-The Epic of Gilgamesh — 18:52
-The Book of Job — 19:54
-Growth of the Soil — 21:01
-Handicraft Books — 22:16
-Strength Training Books — 23:17
-Lord of the Rings — 24:46
-Shakespeare: Coriolanus, the Tragedies — 25:33
-Moby-Dick — 27:26
-Goethe: Faust — 28:57
-Dauntless — 30:05
-The Cultured Thug Handbook — 30:56
+- [Acervo de imagens da Galeria Nacional de Artes](https://www.nga.gov/collection-search-result.html?sortOrder=DEFAULT&artobj_downloadable=Image_download_available&pageNumber=1&lastFacet=artobj_downloadable)
